@@ -1,0 +1,74 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    font-family: 'Roboto', sans-serif;
+}
+
+header,
+.welcome,
+footer {
+    background-color: #1F2937;
+}
+
+.header-logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #F9FAF8;
+}
+
+.header-link,
+.subtext {
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: 900;
+    color: #F9FAF8;
+}
+
+h2 {
+    font-size: 36px;
+    font-weight: 900;
+    color: #1F2937;
+}
+
+button {
+    background-color: #3882F6;
+    color: #F9FAF8;
+}
+
+.quote {
+    background-color: #E5E7EB;
+}
+
+.quotation {
+    font-size: 36px;
+    font-weight: 300;
+    color: #1F2937;
+}
+
+.citation {
+    font-size: 18px;
+    font-weight: 900;
+    color: #1F2937;
+    text-align: right;
+}
+
+.action {
+    color: #F9FAF8;
+    background-color: #3882F6;
+    margin: 50px 150px;
+}
+
+footer {
+    color: #F9FAF8;
+    text-align: center;
+}
