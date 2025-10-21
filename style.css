@@ -64,16 +64,24 @@ h1 {
     color: #F9FAF8;
 }
 
-img {
+.hero-image {
     max-width: 500px;
     height: auto;
-    border: none;
+    border: 4px solid #E5E7EB;
     border-radius: 8px;
 }
 
-figcaption {
+figcaption.fig-hero {
     color: #E5E7EB;
     padding: 8px;
+    font-size: 12px;
+}
+
+figcaption.fig-square {
+    color: #686868;
+    padding: 8px;
+    width: 200px;
+    text-align: center;
 }
 
 .welcome-left {
@@ -83,30 +91,60 @@ figcaption {
     gap: 12px;
 }
 
+.images {
+    display: flex;
+    flex-direction: column;
+    padding: 50px 200px;
+    gap: 36px;
+}
+
+.images-row {
+    display: flex;
+    gap: 36px;
+    justify-content: center;
+}
+
+.square-image {
+    border: 4px solid #3882F6;
+    border-radius: 16px;
+}
+
 h2 {
     font-size: 36px;
     font-weight: 900;
     color: #1F2937;
+    text-align: center;
 }
 
 button {
     background-color: #3882F6;
     color: #F9FAF8;
     width: fit-content;
-    padding: 8px 30px;
+    padding: 10px 30px;
     font-size: 16px;
     font-weight: 900;
     border: none;
     border-radius: 8px;
 }
 
+button:hover {
+    background-color: #F9FAF8;
+    color: #3882F6;
+}
+
+button.button-border {
+    border: 2px solid #F9FAF8;
+}
+
 .quote {
     background-color: #E5E7EB;
+    padding: 100px 400px;
 }
 
 .quotation {
     font-size: 36px;
     font-weight: 300;
+    font-style: italic;
     color: #1F2937;
 }
 
@@ -120,10 +158,21 @@ button {
 .action {
     color: #F9FAF8;
     background-color: #3882F6;
-    margin: 50px 150px;
+    margin: 100px 300px;
+    border: none;
+    border-radius: 16px;
+    padding: 50px 100px;
+    display: flex;
+    justify-content: space-between;
+}
+
+h3 {
+    font-size: 24px;
+    font-weight: 900;
 }
 
 footer {
     color: #F9FAF8;
     text-align: center;
+    padding: 40px;
 }
