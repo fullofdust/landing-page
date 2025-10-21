@@ -45,6 +45,10 @@ a:hover {
     color: #F9FAF8;
 }
 
+a.photo-cred:hover {
+    color: #9f9f9f;
+}
+
 .header-link,
 .subtext {
     font-size: 18px;
@@ -64,17 +68,21 @@ h1 {
     color: #F9FAF8;
 }
 
+.strikethrough {
+    text-decoration: line-through;
+}
+
 .hero-image {
     max-width: 500px;
     height: auto;
     border: 4px solid #E5E7EB;
-    border-radius: 8px;
+    border-radius: 16px;
 }
 
 figcaption.fig-hero {
     color: #E5E7EB;
     padding: 8px;
-    font-size: 12px;
+    font-size: 13px;
 }
 
 figcaption.fig-square {
@@ -82,6 +90,7 @@ figcaption.fig-square {
     padding: 8px;
     width: 200px;
     text-align: center;
+    font-size: 15px;
 }
 
 .welcome-left {
@@ -107,6 +116,12 @@ figcaption.fig-square {
 .square-image {
     border: 4px solid #3882F6;
     border-radius: 16px;
+    width: 200px;
+    height: 200px;
+}
+
+.square-image:hover {
+    opacity: 0.75;
 }
 
 h2 {
